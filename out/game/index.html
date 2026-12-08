@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Striker League Pro</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #0a1a0f; min-height: 100vh; display: flex; flex-direction: column; align-items: center; font-family: 'Segoe UI', Arial, sans-serif; }
+    #game-container { position: relative; }
+    #game { display: block; background: #000; border-radius: 4px; box-shadow: 0 0 30px rgba(0,100,50,0.5); }
+    #status { position: absolute; bottom: -30px; left: 0; right: 0; text-align: center; color: #8f8; font: 14px monospace; min-height: 20px; pointer-events: none; }
+    h1 { color: #4da6ff; margin: 20px 0 10px; font-size: 28px; text-shadow: 0 0 10px #0066ff; }
+    .info { color: #888; font-size: 13px; max-width: 800px; text-align: center; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <h1>Striker League Pro</h1>
+  <div id="game-container">
+    <canvas id="game"></canvas>
+    <div id="status"></div>
+  </div>
+  <p class="info">Arrow keys / WASD to move • Space to shoot • X to pass • Shift to sprint • C to switch player • P to pause</p>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
